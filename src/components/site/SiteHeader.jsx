@@ -123,19 +123,20 @@ export default function SiteHeader() {
       <div className="container-page flex h-16 items-center gap-3">
         <Link to="/" className="group flex shrink-0 items-center gap-2.5">
           <motion.span
-            className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-sky-500 text-white shadow-sm"
-            animate={reduce ? undefined : { y: [0, -2, 0] }}
-            transition={{ duration: 3.4, repeat: Infinity, ease: "easeInOut" }}>
+            className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-sky-500 text-white shadow-sm"
+            whileHover={reduce ? undefined : { scale: 1.05 }}
+            transition={{ duration: 0.3, ease: "easeOut" }}>
             
             <span className="logo-ripple absolute inset-0 rounded-xl border border-primary/50" />
             <Droplets className="h-4.5 w-4.5" strokeWidth={2.2} />
           </motion.span>
-          <span className="max-w-[158px] leading-[1.2]">
-            <span className="block font-heading text-[10.5px] font-extrabold leading-[1.25] tracking-tight">
-              Smart Water Purification and Quality Monitoring System
+          <span className="flex max-w-[170px] flex-col justify-center">
+            <span className="font-heading text-[11px] font-extrabold leading-[1.3] tracking-tight text-foreground">
+              Smart Water Purification
             </span>
-
-            
+            <span className="font-heading text-[9.5px] font-semibold leading-[1.35] tracking-tight text-muted-foreground">
+              and Quality Monitoring System
+            </span>
           </span>
         </Link>
 
