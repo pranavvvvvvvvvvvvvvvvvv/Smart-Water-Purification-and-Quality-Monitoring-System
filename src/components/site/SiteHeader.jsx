@@ -130,9 +130,10 @@ export default function SiteHeader() {
             <span className="logo-ripple absolute inset-0 rounded-xl border border-primary/50" />
             <Droplets className="h-4.5 w-4.5" strokeWidth={2.2} />
           </motion.span>
-          <span className="leading-none">
-            <span className="block font-heading text-[15px] font-extrabold tracking-tight">SWPS</span>
-            
+          <span className="max-w-[158px] leading-[1.2]">
+            <span className="block font-heading text-[10.5px] font-extrabold leading-[1.25] tracking-tight">
+              Smart Water Purification and Quality Monitoring System
+            </span>
 
             
           </span>
@@ -218,7 +219,9 @@ export default function SiteHeader() {
             </SheetTrigger>
             <SheetContent side="right" className="w-[86vw] max-w-sm overflow-y-auto p-6">
               <div className="mb-6 flex items-center justify-between">
-                <span className="font-heading text-sm font-bold">SWPS</span>
+                <span className="max-w-[180px] font-heading text-[11.5px] font-bold leading-[1.2]">
+                  Smart Water Purification and Quality Monitoring System
+                </span>
                 <div className="flex items-center gap-2">
                   <LanguageMenu compact />
                   <ThemeToggle />
