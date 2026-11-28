@@ -56,7 +56,12 @@ export default function SiteFooter() {
               <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-sky-500 text-white">
                 <Droplets className="h-4.5 w-4.5" strokeWidth={2.2} />
               </span>
-              <span className="font-heading text-sm font-extrabold tracking-tight">SWPS</span>
+              <span className="font-heading text-[11px] font-extrabold leading-[1.2] tracking-tight">
+                Smart Water Purification
+                <span className="block text-[10px] font-semibold text-muted-foreground">
+                  and Quality Monitoring System
+                </span>
+              </span>
             </div>
             <p className="mt-4 max-w-xs text-[13px] leading-relaxed text-muted-foreground">
               {tr(
@@ -115,11 +120,6 @@ export default function SiteFooter() {
             ))}
           </nav>
           <p className="flex items-center gap-1.5">
-            {tr("Developed by")}{" "}
-            <Link to="/contact#developer" className="font-semibold text-foreground hover:text-primary">
-              Pranav
-            </Link>
-            <span className="text-border">·</span>
             <Link to="/contact" className="hover:text-primary">
               {tr("Developer / Contact")}
             </Link>
