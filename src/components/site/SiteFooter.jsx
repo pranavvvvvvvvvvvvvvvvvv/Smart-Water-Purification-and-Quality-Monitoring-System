@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Droplets, ArrowUpRight, Mail } from "lucide-react";
+import { Droplets, Mail } from "lucide-react";
 import { useI18n } from "@/lib/LanguageContext";
 import { useAutoTranslate } from "@/lib/AutoTranslate";
 import EmailLink from "@/components/site/EmailLink";
@@ -68,14 +68,6 @@ export default function SiteFooter() {
                 "A purification unit that monitors itself. Built for villages and mining-affected communities where safe water has to be proven, not assumed."
               )}
             </p>
-            <Link
-              to="/team#developer"
-              className="mt-5 inline-flex items-center gap-2 rounded-full border border-border bg-card px-3.5 py-2 text-xs font-semibold text-foreground transition hover:border-primary/40 hover:text-primary"
-            >
-              <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-              {t("common.developedBy")}
-              <ArrowUpRight className="h-3 w-3" />
-            </Link>
           </div>
 
           <FooterColumn title={tr("Project site")} links={SITE_LINKS} />
