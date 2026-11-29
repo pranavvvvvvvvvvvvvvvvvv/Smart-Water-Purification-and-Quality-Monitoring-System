@@ -130,11 +130,11 @@ export default function SiteHeader() {
             <span className="logo-ripple absolute inset-0 rounded-xl border border-primary/50" />
             <Droplets className="h-4.5 w-4.5" strokeWidth={2.2} />
           </motion.span>
-          <span className="flex max-w-[170px] flex-col justify-center">
-            <span className="font-heading text-[11px] font-extrabold leading-[1.3] tracking-tight text-foreground">
+          <span className="flex max-w-[180px] flex-col justify-center">
+            <span className="font-heading text-[10.5px] font-bold leading-[1.3] tracking-[0.01em] text-foreground">
               Smart Water Purification
             </span>
-            <span className="font-heading text-[9.5px] font-semibold leading-[1.35] tracking-tight text-muted-foreground">
+            <span className="font-heading text-[10.5px] font-bold leading-[1.3] tracking-[0.01em] text-foreground/85">
               and Quality Monitoring System
             </span>
           </span>
