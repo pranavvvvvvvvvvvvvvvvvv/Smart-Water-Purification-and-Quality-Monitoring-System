@@ -130,18 +130,18 @@ export default function SiteHeader() {
             <span className="logo-ripple absolute inset-0 rounded-xl border border-primary/50" />
             <Droplets className="h-4.5 w-4.5" strokeWidth={2.2} />
           </motion.span>
-          <span className="flex max-w-[180px] flex-col justify-center">
-            <span className="font-heading text-[10.5px] font-bold leading-[1.3] tracking-[0.01em] text-foreground">
+          <span className="flex max-w-[172px] flex-col justify-center">
+            <span className="font-heading text-[11.5px] font-extrabold leading-[1.2] tracking-[-0.015em] text-foreground">
               Smart Water Purification
             </span>
-            <span className="font-heading text-[10.5px] font-bold leading-[1.3] tracking-[0.01em] text-foreground/85">
+            <span className="font-display text-[11.5px] italic leading-[1.35] tracking-[-0.01em] text-primary">
               and Quality Monitoring System
             </span>
           </span>
         </Link>
 
         {/* Desktop nav: visible from 1024px up, one line, centred */}
-        <nav className="hidden min-w-0 flex-1 items-center justify-center gap-0.5 lg:flex" aria-label="Main">
+        <nav className="ml-4 hidden min-w-0 flex-1 items-center justify-center gap-0.5 lg:flex xl:ml-7" aria-label="Main">
           {PRIMARY.map((item) =>
           <NavLink
             key={item.to}
